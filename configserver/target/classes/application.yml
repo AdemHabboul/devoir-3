@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: "configserver"
+  profiles:
+    #active: native
+    active: git
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/AdemHabboul/config-repo.git
+          default-label: main
+          clone-on-start: true
+        #native:
+          #search-locations: file:///C:/Users/Mondher/IdeaProjects/adem-spring-cloud/config-repo
+
+server:
+  port: 9999
